@@ -16,6 +16,7 @@ const initialTodos = [
 ]
 
 function App() {
+  // Todo state is maintained in the App component
   const [todos, setTodos] = useState(initialTodos)
   const [newTodo, setNewTodo] = useState('')
   const [filter, setFilter] = useState('all')

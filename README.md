@@ -132,6 +132,15 @@ The project handles events for:
 - [x] README instructions
 - [ ] Push repository to GitHub
 
+## Assignment Features
+
+- Add new tasks
+- Edit existing tasks
+- Mark tasks as completed
+- Delete tasks
+- Filter tasks by status
+- Responsive user interface
+
 ## Submission Note
 
 Before submitting, make sure `node_modules` is not included in the repository. The provided `.gitignore` ignores it automatically.

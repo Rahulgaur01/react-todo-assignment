@@ -185,3 +185,13 @@ h1 { margin: 0; font-size: clamp(32px, 7vw, 48px); letter-spacing: -0.04em; }
   .card-footer { padding: 16px 22px 22px; }
   .header-icon { width: 46px; height: 46px; font-size: 22px; }
 }
+
+
+.task-item {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
